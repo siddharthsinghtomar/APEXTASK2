@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional multi-section website showcasing modern web development skills with responsive design, animations, and interactive components.">
+    <meta name="keywords" content="web development, responsive design, HTML5, CSS3, JavaScript">
+    <meta name="author" content="Your Name">
+    <title>Professional Web Developer Portfolio</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Professional Web Developer Portfolio",
+        "url": "https://yourwebsite.com",
+        "description": "A showcase of modern web development techniques."
+    }
+    </script>
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <!-- Header Section -->
+    <header class="header" role="banner">
+        <div class="container">
+            <nav class="nav" role="navigation" aria-label="Main navigation">
+                <div class="logo">ProDevSite</div>
+                <ul class="nav-list" id="nav-list">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main">
+        <!-- Hero Section -->
+        <section id="hero" class="section hero" role="banner">
+            <div class="container">
+                <h1 class="hero-title">Crafting Digital Experiences</h1>
+                <p class="hero-subtitle">As a professional web developer, I build responsive, accessible, and performant websites.</p>
+                <a href="#about" class="btn btn-primary">Explore My Work</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about" role="region" aria-labelledby="about-title">
+            <div class="container">
+                <h2 id="about-title" class="section-title">About Me</h2>
+                <p class="section-text">With years of experience in HTML5, CSS3, and JavaScript, I specialize in creating user-centric solutions. My approach emphasizes clean code, modern frameworks, and seamless user experiences.</p>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section services" role="region" aria-labelledby="services-title">
+            <div class="container">
+                <h2 id="services-title" class="section-title">Services</h2>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <h3>Responsive Design</h3>
+                        <p>Mobile-first layouts that adapt to any device.</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Performance Optimization</h3>
+                        <p>Fast-loading sites with best practices for SEO and speed.</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Interactive Components</h3>
+                        <p>Custom JavaScript for dynamic, engaging features.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section (New Dynamic Component) -->
+        <section id="testimonials" class="section testimonials" role="region" aria-labelledby="testimonials-title">
+            <div class="container">
+                <h2 id="testimonials-title" class="section-title">Testimonials</h2>
+                <div class="testimonial-slider" id="testimonial-slider">
+                    <div class="testimonial active">
+                        <p>"Incredible attention to detail and professionalism!"</p>
+                        <cite>- Client A</cite>
+                    </div>
+                    <div class="testimonial">
+                        <p>"Delivered beyond expectations with top-notch code."</p>
+                        <cite>- Client B</cite>
+                    </div>
+                    <div class="testimonial">
+                        <p>"Responsive and accessible – highly recommend."</p>
+                        <cite>- Client C</cite>
+                    </div>
+                </div>
+                <button class="slider-btn prev" id="prev-testimonial" aria-label="Previous testimonial">&larr;</button>
+                <button class="slider-btn next" id="next-testimonial" aria-label="Next testimonial">&rarr;</button>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section gallery" role="region" aria-labelledby="gallery-title">
+            <div class="container">
+                <h2 id="gallery-title" class="section-title">Portfolio Gallery</h2>
+                <div class="gallery-grid" id="gallery-grid" role="list" aria-label="Image gallery">
+                    <!-- Images loaded dynamically -->
+                </div>
+            </div>
+            <!-- Enhanced Lightbox -->
+            <div id="lightbox" class="lightbox" role="dialog" aria-labelledby="lightbox-title" aria-hidden="true">
+                <button class="close" id="close-lightbox" aria-label="Close lightbox">&times;</button>
+                <img id="lightbox-img" src="" alt="" aria-describedby="lightbox-caption">
+                <p id="lightbox-caption" class="sr-only">Image description</p>
+                <button class="prev" id="prev" aria-label="Previous image">&larr;</button>
+                <button class="next" id="next" aria-label="Next image">&rarr;</button>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact" role="region" aria-labelledby="contact-title">
+            <div class="container">
+                <h2 id="contact-title" class="section-title">Get In Touch</h2>
+                <form id="contact-form" class="contact-form" role="form" aria-labelledby="contact-title">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required aria-describedby="name-error">
+                        <span class="error" id="name-error" role="alert"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required aria-describedby="email-error">
+                        <span class="error" id="email-error" role="alert"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required aria-describedby="message-error"></textarea>
+                        <span class="error" id="message-error" role="alert"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <p>&copy; 2025 ProDevSite . Built with passion by a professional developer.</p>
+            <nav aria-label="Footer navigation">
+                <a href="#hero">Home</a> | <a href="#about">About</a> | <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
